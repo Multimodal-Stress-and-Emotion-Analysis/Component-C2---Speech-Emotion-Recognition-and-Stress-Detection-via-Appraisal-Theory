@@ -1,0 +1,1 @@
+# Component-C2---Speech-Emotion-Recognition-and-Stress-Detection-via-Appraisal-Theory
